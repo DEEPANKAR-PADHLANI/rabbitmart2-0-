@@ -1,0 +1,10 @@
+{
+  "name": "rabbitmq-service-consumer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo AMQP consumers for the 22 monitored service queues",
+  "main": "consumer.js",
+  "scripts": {
+    "start": "node consumer.js"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name":"rabbitmq-dynamic-service-consumer",
+  "version":"2.0.0",
+  "private":true,
+  "main":"consumer.js",
+  "scripts":{"start":"node consumer.js"},
+  "dependencies":{"amqplib":"^0.10.9"}
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="RabbitMart 2.0 — one smart marketplace for shopping, services and support">
+  <meta name="theme-color" content="#17152f">
+  <title>RabbitMart 2.0 — Shop smarter, live better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><div><span class="announcement-pill">NEW</span><span>RabbitMart 2.0 is here — faster, smarter, and built around you.</span></div><button id="announcementClose" aria-label="Close announcement">×</button></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="RabbitMart home"><span class="brand-mark"><i></i>R</span><span>Rabbit<span>Mart</span><sup>2.0</sup></span></a>
+    <nav class="desktop-nav"><a class="active" href="#top">Home</a><a href="#services">Services</a><a href="#orders">Orders</a><a href="#help">Support</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="notificationButton" aria-label="Notifications"><span data-icon="bell"></span><span class="badge">3</span></button>
+      <button class="icon-btn" id="wishlistButton" aria-label="Wishlist"><span data-icon="heart"></span><span class="badge">0</span></button>
+      <button class="profile-chip" id="profileButton"><span class="avatar">AR</span><span class="profile-copy"><b>Alex Rivera</b><small>Gold member</small></span><span class="chevron">⌄</span></button>
+      <button class="menu-btn" id="menuButton" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-grid"></div><div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div>
+      <div class="hero-copy">
+        <span class="eyebrow light"><i></i> YOUR EVERYDAY, UPGRADED</span>
+        <h1>One marketplace.<br><em>Endless possibilities.</em></h1>
+        <p>Shop products, book services, track deliveries, manage payments, and get help—all in one beautifully connected experience.</p>
+        <form class="global-search" id="globalSearchForm"><span data-icon="search"></span><input id="globalSearch" type="search" placeholder="What can we help you find?" autocomplete="off"><button type="submit">Search</button><kbd>⌘ K</kbd></form>
+        <div class="popular-searches"><span>Trending</span><button data-search="Order Tracking">Track my order</button><button data-search="Booking">Book a service</button><button data-search="Returns">Start a return</button></div>
+        <div class="hero-trust"><span><b>4.9</b> ★ customer rating</span><span><b>2 min</b> support response</span><span><b>100%</b> secure payments</span></div>
+      </div>
+      <div class="hero-visual" id="orders">
+        <div class="floating-chip chip-one"><span data-icon="shield"></span><div><b>Payment secured</b><small>Just now</small></div></div>
+        <div class="floating-chip chip-two"><span data-icon="star"></span><div><b>+120 points</b><small>Reward earned</small></div></div>
+        <div class="order-card">
+          <div class="order-card-top"><div><small>LIVE ORDER</small><strong>#RM-4821</strong></div><span class="status-pill"><i></i>On the way</span></div>
+          <div class="product-stage"><div class="speed-lines"></div><div class="parcel"><span>R</span><i></i></div><div class="location-bubble" data-icon="pin"></div></div>
+          <div class="delivery-progress"><span></span><i></i><i></i><i class="active"></i></div>
+          <div class="delivery-meta"><div><small>ARRIVING TODAY</small><strong>Before 7:00 PM</strong></div><button class="arrow-btn" data-service="order-tracking">Track <span>→</span></button></div>
+        </div>
+      </div>
+    </section>
+    <section class="stats-strip" aria-label="Account shortcuts">
+      <button data-service="order"><span class="stat-icon coral" data-icon="bag"></span><span><b>4</b><small>Active orders</small></span><i>→</i></button>
+      <button data-service="loyalty"><span class="stat-icon amber" data-icon="star"></span><span><b>2,480</b><small>Reward points</small></span><i>→</i></button>
+      <button data-service="coupon"><span class="stat-icon violet" data-icon="ticket"></span><span><b>6</b><small>Fresh coupons</small></span><i>→</i></button>
+      <button data-service="booking"><span class="stat-icon aqua" data-icon="calendar"></span><span><b>2</b><small>Upcoming bookings</small></span><i>→</i></button>
+    </section>
+    <section class="services-section" id="services">
+      <div class="section-heading"><div><span class="eyebrow dark"><i></i> ALL-IN-ONE MARKETPLACE</span><h2>What would you like to do?</h2><p>Twenty-two services. One simple, connected experience.</p></div><div class="filter-tabs" id="filterTabs"><button class="active" data-filter="all">All services</button><button data-filter="shopping">Shopping</button><button data-filter="account">My account</button><button data-filter="support">Support</button></div></div>
+      <div class="service-grid" id="serviceGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span data-icon="search"></span><h3>Nothing found</h3><p>Try another search or browse all services.</p><button id="clearSearch">Show all services</button></div>
+    </section>
+    <section class="value-section">
+      <article><span>01</span><div class="value-icon" data-icon="shield"></div><h3>Protected by design</h3><p>Secure payments, private data, and trusted service partners at every step.</p></article>
+      <article><span>02</span><div class="value-icon" data-icon="refresh"></div><h3>Simple, always</h3><p>From checkout to returns, every interaction is designed to feel effortless.</p></article>
+      <article><span>03</span><div class="value-icon" data-icon="headset"></div><h3>Humans when needed</h3><p>Real support, around the clock, with an average response under two minutes.</p></article>
+    </section>
+    <section class="support-banner" id="help">
+      <div class="support-copy"><span class="eyebrow light"><i></i> RABBITCARE</span><h2>Help is just a hop away.</h2><p>Our specialists are ready 24/7—whether it’s an order, payment, booking, or simply a question.</p><div class="support-actions"><button class="primary-btn" data-service="live-chat"><span data-icon="chat"></span>Start live chat</button><button class="secondary-btn" data-service="customer-support">Contact support</button></div></div>
+      <div class="support-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="support-avatar"><span data-icon="headset"></span><i></i></div><span class="reply-chip">Typically replies in 2 min</span></div>
+    </section>
+  </main>
+  <footer><div class="footer-main"><div><a class="brand footer-brand" href="#top"><span class="brand-mark"><i></i>R</span><span>Rabbit<span>Mart</span><sup>2.0</sup></span></a><p>Everything you need, connected in one smart marketplace.</p></div><div class="footer-column"><b>Explore</b><a href="#services">All services</a><button data-service="catalog">Products</button><button data-service="booking">Bookings</button></div><div class="footer-column"><b>Support</b><a href="#help">Help center</a><button data-service="faq">FAQs</button><button data-service="returns">Returns</button></div><div class="footer-column"><b>Account</b><button data-service="profile">My profile</button><button data-service="loyalty">Rewards</button><button id="privacyButton">Privacy</button></div></div><div class="footer-bottom"><small>© 2026 RabbitMart 2.0. Built for better everyday moments.</small><span><i></i>All systems operational</span></div></footer>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="service-drawer" id="serviceDrawer" aria-hidden="true" aria-labelledby="drawerTitle"><div class="drawer-handle"></div><button class="drawer-close" id="drawerClose" aria-label="Close">×</button><div class="drawer-icon" id="drawerIcon"></div><span class="drawer-category" id="drawerCategory"></span><h2 id="drawerTitle"></h2><p id="drawerDescription"></p><div id="drawerContent"></div></aside>
+  <button class="floating-chat" data-service="live-chat"><span data-icon="chat"></span><span>Chat with RabbitCare</span><i></i></button><div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
